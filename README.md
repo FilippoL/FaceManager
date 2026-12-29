@@ -4,7 +4,7 @@ A small Python package with the face processing functionality I needed for my ma
 
 ## Status
 
-Written in 2021 for the thesis, not maintained. There is no requirements file and no pinned versions.
+Written in 2021 for the thesis, now old and not maintained. There is no requirements file and no pinned versions.
 
 ## Stack
 
